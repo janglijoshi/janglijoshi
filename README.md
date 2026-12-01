@@ -1,11 +1,11 @@
 <!-- ========== HEADER ========== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3a0ca3,100:ff2e63&height=220&section=header&text=janglijoshi&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=building%20tools%20nobody%20asked%20for%20(but%20everyone%20uses)&descSize=18&descAlignY=58" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3a0ca3,100:ff2e63&height=220&section=header&text=janglijoshi&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=vibe%20coder%20%E2%80%A2%20gamer%20%E2%80%A2%20video%20editor&descSize=20&descAlignY=58" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/janglijoshi">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF2E63&center=true&vCenter=true&width=620&lines=C%2B%2B+%26+Python+developer;Making+CS2+demos+look+the+way+I+want;Reprocessing+video+with+DLSS5;Servers%2C+Minecraft+%26+infra+%40+HostLyxia" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF2E63&center=true&vCenter=true&width=620&lines=Vibe+coder+%F0%9F%A4%96%E2%9C%A8;Counter-Strike+is+my+whole+personality;Editing+frags+into+cinema+%F0%9F%8E%AC;Building+something+new+every+day" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,22 +19,37 @@
 
 ### ⚡ whoami
 
-```cpp
-struct janglijoshi {
-    const char* based_in   = "India 🇮🇳";
-    const char* org        = "@HostLyxia";
-    const char* langs[]    = { "C++", "Python" };
-    const char* working_on = "DemoTools2 · dlss5-studio";
-    const char* into       = "CS2, game tooling, video, servers";
-};
+```cfg
+// janglijoshi_autoexec.cfg
+
+name          "janglijoshi"
+location      "India 🇮🇳"
+role          "vibe coder // gamer // video editor"
+main_game     "Counter-Strike 2"
+coding_style  "describe it, ship it, fix it later"
+editing       "frags, montages, cinematics"
+crew          "@HostLyxia"
+daily_quest   "build something new"
+
+bind "mouse1" "+clutch"
+echo "gl hf 🔫"
 ```
 
 ---
 
-### 🛠️ Stack
+### 🎮 What I do
+
+- 🔫 **Counter-Strike** — that's my niche: playing it, editing it, and building tools for it
+- 🎬 **Video editing** — turning CS clips into edits that actually hit
+- 🤖 **Vibe coding** — I build with AI. If I need a tool, I make it
+- 🛠️ **New project every day** — some are useful, some are chaos, all are fun
+
+---
+
+### 🧰 Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,css,html,docker,linux,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=pr,ae,ps,python,cpp,vscode,github&theme=dark" />
 </p>
 
 ---
